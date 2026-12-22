@@ -4,8 +4,6 @@
 
 Backend engineer by day, tech enthusiast around the clock. I build Java services, occasionally break them, and like to know exactly why the fix worked.
 
-At work, I led a team of three through a Spring Boot 3 → 4 upgrade and migrated OAuth to Spring Authorization Server while keeping existing clients’ refresh tokens working.
-
 [![Java, Spring Boot, PostgreSQL, Docker, Angular, Kafka and Git](assets/stack.svg)](https://github.com/tandpfun/skill-icons)
 
 ### After hours
