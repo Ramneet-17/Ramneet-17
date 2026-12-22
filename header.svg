@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1060 220" width="1060" height="220">
+<title>Ramneet Singh · Java &amp; Spring Boot</title>
+<rect width="1060" height="220" rx="22" fill="#10151d"/>
+<g font-family="Arial, sans-serif">
+<text x="50" y="108" font-size="65" font-weight="700" letter-spacing="-2" fill="#f5f7fc">Ramneet Singh</text>
+<text x="54" y="158" font-size="22" letter-spacing="4" fill="#7ce4ca">JAVA &amp; SPRING BOOT</text>
+<g fill="#7ce4ca"><circle cx="831" cy="90" r="6"/><circle cx="831" cy="130" r="6"/></g>
+<g transform="translate(653 52)">
+<rect width="76" height="116" rx="10" fill="#303b4b"/>
+<path d="M0 58H76V106Q76 116 66 116H10Q0 116 0 106Z" fill="#263140"/>
+<text x="38" y="92" text-anchor="middle" font-size="96" font-weight="bold" fill="#eef3fa">1</text>
+<path d="M0 58H76" stroke="#10151d" stroke-width="3"/>
+</g>
+<g transform="translate(736 52)">
+<rect width="76" height="116" rx="10" fill="#303b4b"/>
+<path d="M0 58H76V106Q76 116 66 116H10Q0 116 0 106Z" fill="#263140"/>
+<text x="38" y="92" text-anchor="middle" font-size="96" font-weight="bold" fill="#eef3fa">7</text>
+<path d="M0 58H76" stroke="#10151d" stroke-width="3"/>
+</g>
+<g transform="translate(850 52)">
+<rect width="76" height="116" rx="10" fill="#303b4b"/>
+<path d="M0 58H76V106Q76 116 66 116H10Q0 116 0 106Z" fill="#263140"/>
+<text x="38" y="92" text-anchor="middle" font-size="96" font-weight="bold" fill="#eef3fa">0</text>
+<path d="M0 58H76" stroke="#10151d" stroke-width="3"/>
+</g>
+<g transform="translate(933 52)">
+<rect width="76" height="116" rx="10" fill="#303b4b"/>
+<path d="M0 58H76V106Q76 116 66 116H10Q0 116 0 106Z" fill="#263140"/>
+<text x="38" y="92" text-anchor="middle" font-size="96" font-weight="bold" fill="#eef3fa">9</text>
+<path d="M0 58H76" stroke="#10151d" stroke-width="3"/>
+</g>
+</g></svg>
